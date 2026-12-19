@@ -1,0 +1,92 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.121916337446733,
+    "accuracy": 0.5111111111111111,
+    "macro_f1": 0.5110353981740193,
+    "auroc_ovr": 0.6753481481481481,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.9407667680220171,
+    "accuracy": 0.6088888888888889,
+    "macro_f1": 0.6040668119099492,
+    "auroc_ovr": 0.7464592592592593,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.8524831136067709,
+    "accuracy": 0.6222222222222222,
+    "macro_f1": 0.6152113288744921,
+    "auroc_ovr": 0.7765333333333334,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.7804632475881865,
+    "accuracy": 0.6266666666666667,
+    "macro_f1": 0.6203918203918204,
+    "auroc_ovr": 0.7959407407407407,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.7392333059599905,
+    "accuracy": 0.6711111111111111,
+    "macro_f1": 0.6682187983557846,
+    "auroc_ovr": 0.8097185185185185,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.6813920916933002,
+    "accuracy": 0.6622222222222223,
+    "macro_f1": 0.659239332452866,
+    "auroc_ovr": 0.8192296296296296,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.6510327657063802,
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.6632502478318424,
+    "auroc_ovr": 0.8271703703703704,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.6194064978397253,
+    "accuracy": 0.6711111111111111,
+    "macro_f1": 0.6688179955216914,
+    "auroc_ovr": 0.8266074074074075,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.6040971640384558,
+    "accuracy": 0.6533333333333333,
+    "macro_f1": 0.6541269841269841,
+    "auroc_ovr": 0.8282370370370371,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.5691819624467329,
+    "accuracy": 0.6622222222222223,
+    "macro_f1": 0.6580952380952382,
+    "auroc_ovr": 0.8362074074074074,
+    "masked_patch_iou": null,
+    "masked_patch_dice": null
+  }
+]

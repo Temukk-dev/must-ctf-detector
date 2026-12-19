@@ -1,0 +1,112 @@
+{
+  "frozen_dinov2_seed42": [
+    {
+      "image": "test\\cat_real.jpg",
+      "predicted_class": "Full AI",
+      "predicted_index": 2,
+      "probabilities": {
+        "Real": 0.079873226583004,
+        "Masked/Inpainted composite": 0.19701360166072845,
+        "Full AI": 0.7231131792068481
+      }
+    },
+    {
+      "image": "test\\cat_fake.jpg",
+      "predicted_class": "Full AI",
+      "predicted_index": 2,
+      "probabilities": {
+        "Real": 0.09343430399894714,
+        "Masked/Inpainted composite": 0.19425897300243378,
+        "Full AI": 0.7123066782951355
+      }
+    }
+  ],
+  "vit_seed42": [
+    {
+      "image": "test\\cat_real.jpg",
+      "predicted_class": "Real",
+      "predicted_index": 0,
+      "probabilities": {
+        "Real": 0.4691615104675293,
+        "Masked/Inpainted composite": 0.24711006879806519,
+        "Full AI": 0.28372839093208313
+      }
+    },
+    {
+      "image": "test\\cat_fake.jpg",
+      "predicted_class": "Full AI",
+      "predicted_index": 2,
+      "probabilities": {
+        "Real": 0.30117878317832947,
+        "Masked/Inpainted composite": 0.30176758766174316,
+        "Full AI": 0.3970535695552826
+      }
+    }
+  ],
+  "dinov2_lora_seed42": [
+    {
+      "image": "test\\cat_real.jpg",
+      "predicted_class": "Full AI",
+      "predicted_index": 2,
+      "probabilities": {
+        "Real": 0.30308857560157776,
+        "Masked/Inpainted composite": 0.009876882657408714,
+        "Full AI": 0.6870344877243042
+      }
+    },
+    {
+      "image": "test\\cat_fake.jpg",
+      "predicted_class": "Full AI",
+      "predicted_index": 2,
+      "probabilities": {
+        "Real": 0.10520529001951218,
+        "Masked/Inpainted composite": 0.002667412394657731,
+        "Full AI": 0.8921273350715637
+      }
+    }
+  ],
+  "dinov2_lora_seed7": [
+    {
+      "image": "test\\cat_real.jpg",
+      "predicted_class": "Full AI",
+      "predicted_index": 2,
+      "probabilities": {
+        "Real": 0.48367878794670105,
+        "Masked/Inpainted composite": 0.00943023432046175,
+        "Full AI": 0.5068910121917725
+      }
+    },
+    {
+      "image": "test\\cat_fake.jpg",
+      "predicted_class": "Full AI",
+      "predicted_index": 2,
+      "probabilities": {
+        "Real": 0.4365459382534027,
+        "Masked/Inpainted composite": 0.007280092686414719,
+        "Full AI": 0.5561739802360535
+      }
+    }
+  ],
+  "dinov2_lora_seed123": [
+    {
+      "image": "test\\cat_real.jpg",
+      "predicted_class": "Real",
+      "predicted_index": 0,
+      "probabilities": {
+        "Real": 0.7727495431900024,
+        "Masked/Inpainted composite": 0.00585410138592124,
+        "Full AI": 0.22139644622802734
+      }
+    },
+    {
+      "image": "test\\cat_fake.jpg",
+      "predicted_class": "Real",
+      "predicted_index": 0,
+      "probabilities": {
+        "Real": 0.9803736209869385,
+        "Masked/Inpainted composite": 0.0016701840795576572,
+        "Full AI": 0.017956169322133064
+      }
+    }
+  ]
+}

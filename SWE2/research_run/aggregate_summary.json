@@ -1,0 +1,531 @@
+{
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "bf16": true,
+  "manifest_verification": {
+    "dataset": "ComplexDataLab/OpenFakeTiny",
+    "config": "core",
+    "source_split": "train",
+    "seed": 42,
+    "total_samples": 1500,
+    "split_class_counts": {
+      "train": {
+        "0": 350,
+        "1": 350,
+        "2": 350
+      },
+      "validation": {
+        "0": 75,
+        "1": 75,
+        "2": 75
+      },
+      "test": {
+        "0": 75,
+        "1": 75,
+        "2": 75
+      }
+    },
+    "source_id_overlaps": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    }
+  },
+  "dinov2_lora_3seed_aggregate": {
+    "accuracy": {
+      "values": [
+        0.8888888888888888,
+        0.8622222222222222,
+        0.8711111111111111
+      ],
+      "mean": 0.8740740740740741,
+      "std": 0.013578002059128392,
+      "min": 0.8622222222222222,
+      "max": 0.8888888888888888
+    },
+    "macro_f1": {
+      "values": [
+        0.8884715731302396,
+        0.8626221594254092,
+        0.8717617868561266
+      ],
+      "mean": 0.8742851731372584,
+      "std": 0.013108152271152555,
+      "min": 0.8626221594254092,
+      "max": 0.8884715731302396
+    },
+    "auroc_ovr": {
+      "values": [
+        0.9670814814814813,
+        0.9578962962962964,
+        0.9655999999999999
+      ],
+      "mean": 0.9635259259259259,
+      "std": 0.004931353178397884,
+      "min": 0.9578962962962964,
+      "max": 0.9670814814814813
+    },
+    "masked_patch_iou": {
+      "values": [
+        0.846662476882454,
+        0.89878835441856,
+        0.8939595087728928
+      ],
+      "mean": 0.8798034466913022,
+      "std": 0.02880229760749415,
+      "min": 0.846662476882454,
+      "max": 0.89878835441856
+    },
+    "masked_patch_dice": {
+      "values": [
+        0.9124516926208037,
+        0.9432250313548366,
+        0.9385560392243428
+      ],
+      "mean": 0.9314109210666611,
+      "std": 0.01658430370336082,
+      "min": 0.9124516926208037,
+      "max": 0.9432250313548366
+    }
+  },
+  "experiments": {
+    "frozen_dinov2_seed42": {
+      "accuracy": 0.6444444444444445,
+      "macro_f1": 0.6415325255576613,
+      "auroc_ovr": 0.8497777777777777,
+      "masked_patch_iou": 0.35353953744093836,
+      "masked_patch_dice": 0.46722475288951365,
+      "confusion_matrix": [
+        [
+          40,
+          12,
+          23
+        ],
+        [
+          11,
+          59,
+          5
+        ],
+        [
+          18,
+          11,
+          46
+        ]
+      ],
+      "params": {
+        "total": 86589700,
+        "trainable": 6148,
+        "trainable_pct": 0.007100151634663245
+      },
+      "best_validation_epoch": 10,
+      "best_validation_accuracy": 0.6844444444444444,
+      "classification_report": {
+        "Real": {
+          "precision": 0.5882352941176471,
+          "recall": 0.5333333333333333,
+          "f1-score": 0.5594405594405595,
+          "support": 75.0
+        },
+        "Masked/Inpainted composite": {
+          "precision": 0.7228915662650602,
+          "recall": 0.8,
+          "f1-score": 0.759493670886076,
+          "support": 75.0
+        },
+        "Full AI": {
+          "precision": 0.6216216216216216,
+          "recall": 0.6133333333333333,
+          "f1-score": 0.6174496644295302,
+          "support": 75.0
+        },
+        "accuracy": 0.6488888888888888,
+        "macro avg": {
+          "precision": 0.644249494001443,
+          "recall": 0.648888888888889,
+          "f1-score": 0.6454612982520552,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 0.6442494940014429,
+          "recall": 0.6488888888888888,
+          "f1-score": 0.6454612982520552,
+          "support": 225.0
+        }
+      }
+    },
+    "vit_seed42": {
+      "accuracy": 0.6177777777777778,
+      "macro_f1": 0.6137398229036668,
+      "auroc_ovr": 0.8080888888888889,
+      "masked_patch_iou": null,
+      "masked_patch_dice": null,
+      "confusion_matrix": [
+        [
+          36,
+          16,
+          23
+        ],
+        [
+          10,
+          58,
+          7
+        ],
+        [
+          21,
+          9,
+          45
+        ]
+      ],
+      "params": {
+        "total": 86393091,
+        "trainable": 3843,
+        "trainable_pct": 0.004448272374002685
+      },
+      "best_validation_epoch": 5,
+      "best_validation_accuracy": 0.6711111111111111,
+      "classification_report": {
+        "Real": {
+          "precision": 0.5373134328358209,
+          "recall": 0.48,
+          "f1-score": 0.5070422535211268,
+          "support": 75.0
+        },
+        "Masked/Inpainted composite": {
+          "precision": 0.6987951807228916,
+          "recall": 0.7733333333333333,
+          "f1-score": 0.7341772151898734,
+          "support": 75.0
+        },
+        "Full AI": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1-score": 0.6,
+          "support": 75.0
+        },
+        "accuracy": 0.6177777777777778,
+        "macro avg": {
+          "precision": 0.6120362045195709,
+          "recall": 0.6177777777777779,
+          "f1-score": 0.6137398229036668,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 0.6120362045195709,
+          "recall": 0.6177777777777778,
+          "f1-score": 0.6137398229036667,
+          "support": 225.0
+        }
+      }
+    },
+    "dinov2_lora_seed42": {
+      "accuracy": 0.8888888888888888,
+      "macro_f1": 0.8884715731302396,
+      "auroc_ovr": 0.9668148148148147,
+      "masked_patch_iou": 0.8465299730179529,
+      "masked_patch_dice": 0.9121635188192363,
+      "confusion_matrix": [
+        [
+          61,
+          1,
+          13
+        ],
+        [
+          0,
+          75,
+          0
+        ],
+        [
+          11,
+          0,
+          64
+        ]
+      ],
+      "params": {
+        "total": 87179524,
+        "trainable": 595972,
+        "trainable_pct": 0.6836146524498115
+      },
+      "best_validation_epoch": 4,
+      "best_validation_accuracy": 0.8622222222222222,
+      "classification_report": {
+        "Real": {
+          "precision": 0.8472222222222222,
+          "recall": 0.8133333333333334,
+          "f1-score": 0.8299319727891157,
+          "support": 75.0
+        },
+        "Masked/Inpainted composite": {
+          "precision": 0.9868421052631579,
+          "recall": 1.0,
+          "f1-score": 0.9933774834437086,
+          "support": 75.0
+        },
+        "Full AI": {
+          "precision": 0.8311688311688312,
+          "recall": 0.8533333333333334,
+          "f1-score": 0.8421052631578947,
+          "support": 75.0
+        },
+        "accuracy": 0.8888888888888888,
+        "macro avg": {
+          "precision": 0.8884110528847371,
+          "recall": 0.888888888888889,
+          "f1-score": 0.8884715731302396,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 0.8884110528847371,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8884715731302396,
+          "support": 225.0
+        }
+      }
+    },
+    "dinov2_lora_seed7": {
+      "accuracy": 0.8622222222222222,
+      "macro_f1": 0.8626221594254092,
+      "auroc_ovr": 0.957925925925926,
+      "masked_patch_iou": 0.8977021663029774,
+      "masked_patch_dice": 0.9423975316255754,
+      "confusion_matrix": [
+        [
+          61,
+          0,
+          14
+        ],
+        [
+          0,
+          74,
+          1
+        ],
+        [
+          16,
+          0,
+          59
+        ]
+      ],
+      "params": {
+        "total": 87179524,
+        "trainable": 595972,
+        "trainable_pct": 0.6836146524498115
+      },
+      "best_validation_epoch": 6,
+      "best_validation_accuracy": 0.8533333333333334,
+      "classification_report": {
+        "Real": {
+          "precision": 0.7922077922077922,
+          "recall": 0.8133333333333334,
+          "f1-score": 0.8026315789473685,
+          "support": 75.0
+        },
+        "Masked/Inpainted composite": {
+          "precision": 1.0,
+          "recall": 0.9866666666666667,
+          "f1-score": 0.9932885906040269,
+          "support": 75.0
+        },
+        "Full AI": {
+          "precision": 0.7972972972972973,
+          "recall": 0.7866666666666666,
+          "f1-score": 0.7919463087248322,
+          "support": 75.0
+        },
+        "accuracy": 0.8622222222222222,
+        "macro avg": {
+          "precision": 0.8631683631683632,
+          "recall": 0.8622222222222223,
+          "f1-score": 0.8626221594254092,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 0.8631683631683632,
+          "recall": 0.8622222222222222,
+          "f1-score": 0.8626221594254092,
+          "support": 225.0
+        }
+      }
+    },
+    "dinov2_lora_seed123": {
+      "accuracy": 0.8711111111111111,
+      "macro_f1": 0.8717617868561266,
+      "auroc_ovr": 0.9655703703703704,
+      "masked_patch_iou": 0.8928855187495325,
+      "masked_patch_dice": 0.93791711145426,
+      "confusion_matrix": [
+        [
+          65,
+          0,
+          10
+        ],
+        [
+          2,
+          73,
+          0
+        ],
+        [
+          17,
+          0,
+          58
+        ]
+      ],
+      "params": {
+        "total": 87179524,
+        "trainable": 595972,
+        "trainable_pct": 0.6836146524498115
+      },
+      "best_validation_epoch": 5,
+      "best_validation_accuracy": 0.8444444444444444,
+      "classification_report": {
+        "Real": {
+          "precision": 0.7738095238095238,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8176100628930818,
+          "support": 75.0
+        },
+        "Masked/Inpainted composite": {
+          "precision": 1.0,
+          "recall": 0.9733333333333334,
+          "f1-score": 0.9864864864864865,
+          "support": 75.0
+        },
+        "Full AI": {
+          "precision": 0.8529411764705882,
+          "recall": 0.7733333333333333,
+          "f1-score": 0.8111888111888111,
+          "support": 75.0
+        },
+        "accuracy": 0.8711111111111111,
+        "macro avg": {
+          "precision": 0.8755835667600373,
+          "recall": 0.8711111111111111,
+          "f1-score": 0.8717617868561266,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 0.8755835667600373,
+          "recall": 0.8711111111111111,
+          "f1-score": 0.8717617868561264,
+          "support": 225.0
+        }
+      }
+    }
+  },
+  "verification_accuracy_deltas": {
+    "frozen_dinov2_seed42": 0.004444444444444362,
+    "vit_seed42": 0.0,
+    "dinov2_lora_seed42": 0.0,
+    "dinov2_lora_seed7": 0.0,
+    "dinov2_lora_seed123": 0.0
+  },
+  "ood_sample_images": {
+    "frozen_dinov2_seed42": [
+      {
+        "image": "test\\cat_real.jpg",
+        "predicted_class": "Full AI",
+        "predicted_index": 2,
+        "probabilities": {
+          "Real": 0.079873226583004,
+          "Masked/Inpainted composite": 0.19701360166072845,
+          "Full AI": 0.7231131792068481
+        }
+      },
+      {
+        "image": "test\\cat_fake.jpg",
+        "predicted_class": "Full AI",
+        "predicted_index": 2,
+        "probabilities": {
+          "Real": 0.09343430399894714,
+          "Masked/Inpainted composite": 0.19425897300243378,
+          "Full AI": 0.7123066782951355
+        }
+      }
+    ],
+    "vit_seed42": [
+      {
+        "image": "test\\cat_real.jpg",
+        "predicted_class": "Real",
+        "predicted_index": 0,
+        "probabilities": {
+          "Real": 0.4691615104675293,
+          "Masked/Inpainted composite": 0.24711006879806519,
+          "Full AI": 0.28372839093208313
+        }
+      },
+      {
+        "image": "test\\cat_fake.jpg",
+        "predicted_class": "Full AI",
+        "predicted_index": 2,
+        "probabilities": {
+          "Real": 0.30117878317832947,
+          "Masked/Inpainted composite": 0.30176758766174316,
+          "Full AI": 0.3970535695552826
+        }
+      }
+    ],
+    "dinov2_lora_seed42": [
+      {
+        "image": "test\\cat_real.jpg",
+        "predicted_class": "Full AI",
+        "predicted_index": 2,
+        "probabilities": {
+          "Real": 0.30308857560157776,
+          "Masked/Inpainted composite": 0.009876882657408714,
+          "Full AI": 0.6870344877243042
+        }
+      },
+      {
+        "image": "test\\cat_fake.jpg",
+        "predicted_class": "Full AI",
+        "predicted_index": 2,
+        "probabilities": {
+          "Real": 0.10520529001951218,
+          "Masked/Inpainted composite": 0.002667412394657731,
+          "Full AI": 0.8921273350715637
+        }
+      }
+    ],
+    "dinov2_lora_seed7": [
+      {
+        "image": "test\\cat_real.jpg",
+        "predicted_class": "Full AI",
+        "predicted_index": 2,
+        "probabilities": {
+          "Real": 0.48367878794670105,
+          "Masked/Inpainted composite": 0.00943023432046175,
+          "Full AI": 0.5068910121917725
+        }
+      },
+      {
+        "image": "test\\cat_fake.jpg",
+        "predicted_class": "Full AI",
+        "predicted_index": 2,
+        "probabilities": {
+          "Real": 0.4365459382534027,
+          "Masked/Inpainted composite": 0.007280092686414719,
+          "Full AI": 0.5561739802360535
+        }
+      }
+    ],
+    "dinov2_lora_seed123": [
+      {
+        "image": "test\\cat_real.jpg",
+        "predicted_class": "Real",
+        "predicted_index": 0,
+        "probabilities": {
+          "Real": 0.7727495431900024,
+          "Masked/Inpainted composite": 0.00585410138592124,
+          "Full AI": 0.22139644622802734
+        }
+      },
+      {
+        "image": "test\\cat_fake.jpg",
+        "predicted_class": "Real",
+        "predicted_index": 0,
+        "probabilities": {
+          "Real": 0.9803736209869385,
+          "Masked/Inpainted composite": 0.0016701840795576572,
+          "Full AI": 0.017956169322133064
+        }
+      }
+    ]
+  }
+}

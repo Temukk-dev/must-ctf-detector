@@ -1,0 +1,42 @@
+{
+  "accuracy": 0.8888888888888888,
+  "macro_f1": 0.8884715731302396,
+  "auroc_ovr": 0.9670814814814813,
+  "masked_patch_iou": 0.846662476882454,
+  "masked_patch_dice": 0.9124516926208037,
+  "best_validation_epoch": 4,
+  "best_validation_accuracy": 0.8622222222222222,
+  "classification_report": {
+    "Real": {
+      "precision": 0.8472222222222222,
+      "recall": 0.8133333333333334,
+      "f1-score": 0.8299319727891157,
+      "support": 75.0
+    },
+    "Masked/Inpainted composite": {
+      "precision": 0.9868421052631579,
+      "recall": 1.0,
+      "f1-score": 0.9933774834437086,
+      "support": 75.0
+    },
+    "Full AI": {
+      "precision": 0.8311688311688312,
+      "recall": 0.8533333333333334,
+      "f1-score": 0.8421052631578947,
+      "support": 75.0
+    },
+    "accuracy": 0.8888888888888888,
+    "macro avg": {
+      "precision": 0.8884110528847371,
+      "recall": 0.888888888888889,
+      "f1-score": 0.8884715731302396,
+      "support": 225.0
+    },
+    "weighted avg": {
+      "precision": 0.8884110528847371,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8884715731302396,
+      "support": 225.0
+    }
+  }
+}
